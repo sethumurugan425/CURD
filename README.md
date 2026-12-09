@@ -1,32 +1,53 @@
-# EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
-## AIM
+# CRUD-Book-Management-System
+# Exercise: Django MVT – CRUD Operations
+# Title: Book Management System
+## Register No:26010888
+## Date:15-11-26
 
-To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
+## Aim: To develop a simple Book Management System using Django MVT architecture and perform CRUD operations using Django ORM.
 
-## ALGORITHM
+## Problem Statement:
+
+Create a Django web application to manage book details. The application should allow users to add, view, update, and delete book records.
+
+## Model Details:
+
+Create a `Book` model with the following fields:
+
+1. `title` – CharField
+2. `author` – CharField
+3. `price` – IntegerField
+
+## Tasks to Perform:
 
 1. Create a Django project and an application.
-2. Define the `Student` model with the required fields (Name and Email).
-3. Run migrations to create the database table.
-4. Configure URL routing for Home, Add, Update, and Delete operations.
-5. Create the `home()` view to retrieve and display all student records.
-6. Create the `add()` view to insert a new student record into the database.
-7. Create the `update()` view to modify an existing student record using its ID.
-8. Create the `delete()` view to remove a student record using its ID.
-9. Design the HTML page with separate forms/buttons for Add, View, Update, and Delete operations.
-10. Run the Django development server and perform all CRUD operations through the web browser.
+2. Define the `Book` model and perform database migrations.
+3. Implement the Create operation to add new book details.
+4. Implement the Read operation to display all books.
+5. Implement the Update operation to modify a book's price.
+6. Implement the Delete operation to remove a book record.
+7. Configure URL routing and create the required HTML templates.
+8. Test all CRUD operations in the browser.
 
-## PROGRAM
-
-
-
-## OUTPUT
+## Source Code:
+```python
+from django.db import models
 
 
+class Book(models.Model):
+    title = models.CharField(max_length=200)
+    author = models.CharField(max_length=200)
+    price = models.IntegerField()
 
-## RESULT
+    def __str__(self):
+        return self.title
+```
 
-A Django-based CRUD web application was successfully developed to perform Create, Read, Update, and Delete operations on student records using SQLite as the backend database.
+## Output:
+![app](SCREENSHOTS/1.png)
+![app](SCREENSHOTS/2.png)
+![app](SCREENSHOTS/3.png)
+![app](SCREENSHOTS/4.png)
 
-
+## Result:
+A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
